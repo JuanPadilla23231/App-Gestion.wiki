@@ -4,7 +4,7 @@ En esta pantalla, el usuario debe ingresar su usuario y contraseña para acceder
   *Contraseña
   *Botón de Iniciar Sesión
 
-Autenticación del Usuario
+Autenticación del Usuario.
 Cuando el usuario hace clic en Iniciar Sesión, el sistema verifica si las credenciales son correctas. Dependiendo del tipo de usuario (vendedor o cliente), el sistema lo redirige a la vista correspondiente.
 
 Vista del Vendedor:
@@ -17,6 +17,7 @@ Vista del Vendedor:
 *Monto Pagado
 *Monto Pendiente
 *Accion
+
 -Gestión:
 *Boton para Crear nuevo cliente: Un formulario para agregar un nuevo cliente con los datos necesarios.
 *Boton para Modificar cliente: Opción para editar los detalles de un cliente existente.
