@@ -1,0 +1,1 @@
+Objetivo: En el futuro, se planea agregar la opción para que el usuario pueda subir imágenes, lo que permitirá al vendedor contar con mayor certeza sobre el producto que desea adquirir el cliente. Se tiene previsto lanzar una versión beta en el mes de abril.
